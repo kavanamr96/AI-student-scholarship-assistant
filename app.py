@@ -322,4 +322,4 @@ Try asking:
 
 if __name__ == "__main__":
     print("Student Scholarship Assistant Started!")
-    app.run(debug=True)
+    app.run(debug=False, use_reloader=False)
