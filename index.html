@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Scholarship Assistant</title>
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="main-container">
+
+    <div class="header">
+        <h1>🎓 Scholarship Assistant</h1>
+        <p>Your guide to student scholarships</p>
+    </div>
+
+    <div class="chat-container">
+
+        <div id="chat-box">
+            <div class="bot-message">
+                Hello! 👋 Welcome to Scholarship Assistant.
+                <br><br>
+                I can help you with scholarship information,
+                eligibility, documents and application guidance.
+            </div>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="user-input"
+            placeholder="Type your question here...">
+
+            <button onclick="sendMessage()">Send</button>
+        </div>
+
+    </div>
+
+    <div class="suggestions">
+        <p>Try asking:</p>
+        <button onclick="askQuestion('What scholarships are available?')">Scholarships</button>
+        <button onclick="askQuestion('What are the eligibility criteria?')">Eligibility</button>
+        <button onclick="askQuestion('What documents are required?')">Documents</button>
+        <button onclick="askQuestion('What is the application deadline?')">Deadline</button>
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
